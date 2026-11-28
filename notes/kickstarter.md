@@ -11,11 +11,15 @@ tags:
 
 ## How to estimate the success of a project
 
-### Feasability
-Do the goals seem attainable? Are they promising to much? Do the risks seem well considered.
+### Feasibility
+Do the goals seem attainable? Are they promising too much? Do the risks seem well considered.
+
+### Presentation
+Is there a clear use case or result shown for the project? If there are only renders or AI-generated imagery, you should probably stay away.
 
 ### Track Record
-Did the creator deliver on previous projects?
+Did the creator deliver on previous projects? Check their profile or website (if they don't have one, that's another red flag)
+
 
 ## Favorite Projects
 - Pebble Time
@@ -23,10 +27,10 @@ Did the creator deliver on previous projects?
 - Bomber Barrel
 - Playbulbs
 - Creality CR6-SE
-- [Orba](https://www.kickstarter.com/projects/artiphon/orba-by-artiphon-an-instrument-designed-for-your-hands)
 
 ## Still waiting...
 - [HyperDisk](https://www.kickstarter.com/projects/hyperdisk/hyperdisk-probably-the-smallest-and-fastest-portable-ssd)
 - [PRO30](https://www.kickstarter.com/projects/munitio/pro30-wireless-compact-high-fidelity-on-ear-headph)
 
 ![waiting](https://media1.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif?cid=e1bb72fftt42r7rurh93gzbc0ayzu41uketmg0wllu0xuv5k&rid=giphy.gif)
+(these are the ones I got ripped off on)
